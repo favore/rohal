@@ -1,0 +1,32 @@
+[
+  {
+    "id": "staff-owner-01",
+    "email": "info@rohal.co.ke",
+    "name": "Rohal Technologies (Primary Super Admin)",
+    "role": "admin",
+    "roleTitle": "Primary Super Administrator & Store Owner",
+    "phone": "+254 735 576 324",
+    "department": "Executive Store Administration",
+    "permissions": ["all"],
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "isActive": true,
+    "isApproved": true,
+    "approvalStatus": "approved",
+    "isOwner": true
+  },
+  {
+    "id": "staff-owner-02",
+    "email": "technologiesrohal@gmail.com",
+    "name": "Rohal Technologies Gmail (Super Admin & Owner)",
+    "role": "admin",
+    "roleTitle": "Store Owner & Super Administrator (Gmail)",
+    "phone": "+254 791 972 139",
+    "department": "Executive Store Administration",
+    "permissions": ["all"],
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "isActive": true,
+    "isApproved": true,
+    "approvalStatus": "approved",
+    "isOwner": true
+  }
+]

@@ -1,0 +1,141 @@
+{
+  "entities": {
+    "product": {
+      "title": "Product",
+      "description": "Store inventory product item",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "price": { "type": "number" },
+        "originalPrice": { "type": "number" },
+        "category": { "type": "string" },
+        "subcategory": { "type": "string" },
+        "brand": { "type": "string" },
+        "inStock": { "type": "boolean" },
+        "stockUnits": { "type": "number" },
+        "description": { "type": "string" },
+        "images": { "type": "array" },
+        "sku": { "type": "string" },
+        "rating": { "type": "number" },
+        "reviewsCount": { "type": "number" },
+        "reviews": { "type": "array" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "name", "price", "category", "inStock"]
+    },
+    "order": {
+      "title": "Customer Order",
+      "description": "E-commerce customer order record",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "orderNumber": { "type": "string" },
+        "items": { "type": "array" },
+        "subtotal": { "type": "number" },
+        "deliveryFee": { "type": "number" },
+        "total": { "type": "number" },
+        "status": { "type": "string" },
+        "payment": { "type": "object" },
+        "customer": { "type": "object" },
+        "date": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "orderNumber", "items", "total", "status", "customer"]
+    },
+    "systemConfig": {
+      "title": "System Configuration",
+      "description": "Store settings, contact info, CMS content, taxonomy, loyalty, promotions, services, and theme config",
+      "type": "object",
+      "properties": {
+        "storeName": { "type": "string" },
+        "email": { "type": "string" },
+        "metaKeywords": { "type": "string" },
+        "pickupStations": { "type": "array" },
+        "enableOrderEmailNotifications": { "type": "boolean" },
+        "emailNotificationsConfig": { "type": "object" },
+        "updatedAt": { "type": "string" }
+      }
+    },
+    "plugin": {
+      "title": "Store Plugin",
+      "description": "Installed and connected store extension or WordPress plugin",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "slug": { "type": "string" },
+        "category": { "type": "string" },
+        "version": { "type": "string" },
+        "isEnabled": { "type": "boolean" },
+        "isInstalled": { "type": "boolean" },
+        "settings": { "type": "object" },
+        "configSummary": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "name", "category", "isEnabled"]
+    },
+    "review": {
+      "title": "Customer Review",
+      "description": "Verified customer review linked to a catalog product",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "productId": { "type": "string" },
+        "productName": { "type": "string" },
+        "author": { "type": "string" },
+        "location": { "type": "string" },
+        "rating": { "type": "number" },
+        "comment": { "type": "string" },
+        "verifiedPurchase": { "type": "boolean" },
+        "moderationStatus": { "type": "string" },
+        "helpfulCount": { "type": "number" },
+        "date": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "productId", "author", "rating", "comment"]
+    },
+    "inquiry": {
+      "title": "Service Inquiry",
+      "description": "Customer technical service, training, or POS consultation inquiry",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "inquiryNumber": { "type": "string" },
+        "serviceTitle": { "type": "string" },
+        "customerName": { "type": "string" },
+        "phoneNumber": { "type": "string" },
+        "details": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "inquiryNumber", "serviceTitle", "customerName", "phoneNumber", "details"]
+    }
+  },
+  "firestore": {
+    "/products/{productId}": {
+      "schema": "product",
+      "description": "Public store products catalog"
+    },
+    "/orders/{orderId}": {
+      "schema": "order",
+      "description": "Customer orders collection"
+    },
+    "/system/{configDoc}": {
+      "schema": "systemConfig",
+      "description": "Global store settings, CMS themes, taxonomy, loyalty, promotions, and services"
+    },
+    "/plugins/{pluginId}": {
+      "schema": "plugin",
+      "description": "Store plugins and extension configurations"
+    },
+    "/reviews/{reviewId}": {
+      "schema": "review",
+      "description": "Customer reviews and moderation records"
+    },
+    "/inquiries/{inquiryId}": {
+      "schema": "inquiry",
+      "description": "Enterprise services and ICT Academy inquiries"
+    }
+  }
+}

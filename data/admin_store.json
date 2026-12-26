@@ -1,0 +1,661 @@
+{
+  "cmsContent": {
+    "siteUrl": "https://rohal.co.ke",
+    "isCustomUrlConnected": false,
+    "activeThemeId": "flatsome",
+    "topNoticeText": "",
+    "topNoticeEnabled": false,
+    "storeNotice": "Official distributor for HP, Dell, Lenovo, Epson & POS accessories in Kenya. 100% Genuine with Warranty.",
+    "heroHeadline": "Premium Laptops, POS Systems & Electronics in Kenya",
+    "heroSubheadline": "Exclusive Eldoret tech warehouse deals delivered to your doorstep or local pickup station in Nairobi and countrywide with Lipa na M-Pesa.",
+    "heroBadgeText": "Official WordPress E-Commerce CMS",
+    "heroCtaText": "Shop Tech Deals",
+    "promoCode": "",
+    "promoDiscountPercent": 0,
+    "mpesaPaybillNumber": "4114283",
+    "mpesaAccountNumber": "ROHALTECH",
+    "lastSyncedAt": "14:58"
+  },
+  "mpesaConfig": {
+    "environment": "production",
+    "consumerKey": "",
+    "consumerSecret": "",
+    "passkey": "",
+    "shortcode": "4114283",
+    "shortcodeType": "paybill",
+    "paybillNumber": "4114283",
+    "tillNumber": "",
+    "callbackUrl": "",
+    "accountReference": "ROHALTECH",
+    "transactionDesc": "Rohal Purchase"
+  },
+  "systemSettings": {
+    "storeName": "Rohal Technologies Ltd",
+    "tagline": "Premium Laptops, POS Systems & Electronics in Kenya",
+    "currency": "KSh",
+    "phone1": "+254 735 576 324",
+    "phone2": "+254 791 972 139",
+    "phone3": "+256 744 067 141",
+    "email": "info@rohal.co.ke",
+    "address": "Tarita Centre, 4th Floor Rm 33, Eldoret, Kenya",
+    "workingHours": "Mon - Sat: 8:00 AM - 6:30 PM",
+    "defaultPickupFee": 250,
+    "defaultDoorstepFee": 500,
+    "freeDeliveryThreshold": 50000,
+    "eldoretPickupFee": 50,
+    "eldoretDoorstepFee": 150,
+    "remoteCountySurcharge": 200,
+    "estimatedDeliveryDaysLocal": "Same Day / Next Day",
+    "estimatedDeliveryDaysUpcountry": "2-3 Business Days",
+    "kraEtiMSNumber": "P051849204Z",
+    "taxRatePercent": 16,
+    "enableCustomerOrderTracking": true,
+    "enableStockAlerts": true,
+    "deliveryMethods": [
+      {
+        "id": "pickup_station",
+        "name": "Rohal Pickup Station Hub / County Locker",
+        "description": "Collect at your nearest secure Rohal county locker or partner collection station in any county or ward (3-5 days transit, lowest cost from 50 bob).",
+        "baseFee": 50,
+        "estimatedDays": "3 - 5 Business Days",
+        "badge": "From 50 Bob (Cheapest)",
+        "type": "pickup_station",
+        "isEnabled": true,
+        "freeDeliveryEligible": false
+      },
+      {
+        "id": "doorstep_standard",
+        "name": "Standard Doorstep Courier Delivery (To Home / Office)",
+        "description": "Direct courier delivery to your doorstep in any county or town (available when selected from options).",
+        "baseFee": 250,
+        "estimatedDays": "1 - 2 Business Days",
+        "badge": "Doorstep Courier",
+        "type": "doorstep",
+        "isEnabled": true,
+        "freeDeliveryEligible": false
+      },
+      {
+        "id": "express_same_day",
+        "name": "Rohal Express Priority Dispatch (Same Day Delivery)",
+        "description": "High-priority dispatch for urgent office, business, and school setups.",
+        "baseFee": 420,
+        "estimatedDays": "Same-Day (Under 12h)",
+        "badge": "Priority Rush",
+        "type": "express",
+        "isEnabled": true,
+        "freeDeliveryEligible": false
+      },
+      {
+        "id": "upcountry_parcel",
+        "name": "Rohal Countrywide Parcel Freight",
+        "description": "Scheduled parcel & heavy hardware cargo to all 47 counties across Kenya.",
+        "baseFee": 350,
+        "estimatedDays": "2 - 3 Business Days",
+        "badge": "Nationwide Cargo",
+        "type": "custom",
+        "isEnabled": true,
+        "freeDeliveryEligible": false
+      },
+      {
+        "id": "eldoret_store_pickup",
+        "name": "Eldoret Store Pickup (Tarita Centre 4th Flr Rm 33)",
+        "description": "Direct in-person collection and hardware inspection at Rohal Technologies Eldoret.",
+        "baseFee": 50,
+        "estimatedDays": "Instant / Same-Day",
+        "badge": "Handling KSh 50",
+        "type": "store_pickup",
+        "isEnabled": true,
+        "freeDeliveryEligible": false
+      }
+    ],
+    "expressBadgeLabel": "EXPRESS",
+    "expressDeliverySubtitle": "Jumia-Style Express (24h Dispatch)",
+    "expressSlaHours": "24-48 Hours",
+    "officialStoreBadgeText": "Official Rohal Store",
+    "warrantyTermsText": "1 Year Comprehensive Local Warranty & Technical Support",
+    "returnPolicyText": "7 Days Hassle-Free Returns & Money-back Guarantee",
+    "securePaymentBadgeText": "Lipa na M-Pesa 100% Secure Instant Checkout",
+    "topAnnouncementText": "",
+    "pickupStoreName": "Rohal Store Eldoret (Tarita Centre, 4th Floor Rm 33)",
+    "customPickupStations": [],
+    "shippingRules": {
+      "localBaseFee": 50,
+      "nearPickupStationBaseFee": 50,
+      "regionalBaseFee": 140,
+      "nationalBaseFee": 220,
+      "remoteCountySurcharge": 120,
+      "perKmRate": 15,
+      "eldoretLocalKm": 15,
+      "baseWeightAllowanceKg": 1,
+      "perKgRate": 45,
+      "delicateHandlingFee": 120,
+      "standardUrgencyFee": 0,
+      "expressUrgencyFee": 200,
+      "priorityUrgencyFee": 420,
+      "minFee": 50,
+      "maxFee": 1500,
+      "smallItemSurcharge": 0,
+      "mediumItemSurcharge": 60,
+      "bulkyItemSurcharge": 180,
+      "enableValueInsurance": false,
+      "highValueThreshold": 50000,
+      "valueInsuranceRatePercent": 0.5,
+      "maxValueInsuranceFee": 300,
+      "standardSecurityFee": 0,
+      "highSecurityEscortFee": 180
+    },
+    "seoTitle": "Rohal Online - Kenya Tech, Laptops & POS Electronics",
+    "seoDescription": "A premier Kenyan e-commerce platform mirroring Rohal Technologies catalog with Jumia-inspired layout, advanced search filtering, Kenyan Shillings pricing, and Lipa na M-Pesa integration.",
+    "seoKeywords": "laptops kenya, refurbished hp elitebook, dell latitude eldoret, mpesa electronics, jumia kenya laptops, pos machine kenya, cheap laptops nairobi",
+    "metaKeywords": "laptops kenya, refurbished hp elitebook, dell latitude eldoret, mpesa electronics, jumia kenya laptops, pos machine kenya, cheap laptops nairobi",
+    "ogTitle": "Rohal Online - Premium Laptops & Electronics Kenya",
+    "ogDescription": "Shop quality refurbished HP, Dell, Lenovo laptops, thermal receipt printers, and barcode scanners. Delivery across all 47 counties with Lipa na M-Pesa.",
+    "ogImage": "/rohal-logo.jpg",
+    "twitterCard": "summary_large_image",
+    "canonicalUrl": "https://rohal.co.ke",
+    "metaRobots": "index, follow",
+    "logoUrl": "/rohal-logo.jpg",
+    "logoText": "ROHAL",
+    "logoSubtext": "ONLINE SOLUTION",
+    "logoTagline": "TECHNOLOGIES",
+    "brandColor": "#0052cc",
+    "secondaryColor": "#e61e2b",
+    "headerBgColor": "#ffffff"
+  },
+  "taxonomyConfig": {
+    "categories": [
+      {
+        "id": "Laptops & Computers",
+        "label": "Laptops & Computers",
+        "icon": "Laptop",
+        "description": "HP, Dell, Lenovo, MacBooks & Desktop Workstations",
+        "subcategories": [
+          "Laptops",
+          "Desktops",
+          "Refurbished Laptops",
+          "Workstations"
+        ],
+        "itemCount": 5
+      },
+      {
+        "id": "Smartphones & Tablets",
+        "label": "Smartphones & Tablets",
+        "icon": "Smartphone",
+        "description": "Nokia, Samsung Galaxy, Xiaomi, Tecno & iPhones",
+        "subcategories": [
+          "Smartphones",
+          "Tablets",
+          "Feature Phones"
+        ],
+        "itemCount": 5
+      },
+      {
+        "id": "POS Systems & Retail",
+        "label": "POS Systems & Software",
+        "icon": "Store",
+        "description": "Touch Terminals, Receipt Printers, Scanners & e-TIMS",
+        "subcategories": [
+          "POS Terminals",
+          "Receipt Printers",
+          "Barcode Scanners",
+          "POS Software"
+        ],
+        "itemCount": 4
+      },
+      {
+        "id": "Computer Accessories",
+        "label": "Computer Accessories",
+        "icon": "HardDrive",
+        "description": "Monitors, Keyboards, NVMe SSDs, External HDDs & Chargers",
+        "subcategories": [
+          "Monitors",
+          "Keyboards & Mice",
+          "Storage & Drives",
+          "Cables & Adapters"
+        ],
+        "itemCount": 4
+      },
+      {
+        "id": "Networking & CCTV",
+        "label": "Networking & CCTV",
+        "icon": "ShieldCheck",
+        "description": "Routers, Hikvision Kits, Cat6 Cables, IP Cameras",
+        "subcategories": [
+          "Routers & Networking",
+          "CCTV & Security",
+          "Switches"
+        ],
+        "itemCount": 2
+      },
+      {
+        "id": "Power & UPS",
+        "label": "Power & UPS",
+        "icon": "Zap",
+        "description": "APC & Mercury UPS Units, Inverters, Surge Guards",
+        "subcategories": [
+          "UPS Units",
+          "Surge Protectors",
+          "Inverters"
+        ],
+        "itemCount": 2
+      },
+      {
+        "id": "Audio & Appliances",
+        "label": "Appliances & TVs",
+        "icon": "Tv",
+        "description": "Digital Smart TVs, Microwaves, Air Fryers & Soundbars",
+        "subcategories": [
+          "Kitchen Appliances",
+          "TVs & Entertainment"
+        ],
+        "itemCount": 3
+      },
+      {
+        "id": "Security & Biometrics",
+        "label": "Security & Biometrics",
+        "icon": "ShieldCheck",
+        "description": "Biometric access control, electronic turnstiles, and metal detectors",
+        "subcategories": [
+          "Biometric Clocks",
+          "Access Control Panels",
+          "Electric Strike Locks",
+          "Face Recognition Terminals"
+        ],
+        "itemCount": 0
+      }
+    ],
+    "brands": [
+      "HP",
+      "Dell",
+      "Lenovo",
+      "Apple",
+      "Samsung",
+      "Nokia",
+      "Tecno",
+      "Xiaomi",
+      "Epson",
+      "Xprinter",
+      "Rohal",
+      "Vitron",
+      "Hikvision",
+      "APC",
+      "Mercury",
+      "Logitech"
+    ]
+  },
+  "loyaltyConfig": {
+    "enabled": true,
+    "programTitle": "Rohal Rewards Club",
+    "kshPerPoint": 100,
+    "discountPerPoint": 1,
+    "welcomeBonusPoints": 0,
+    "minPointsToRedeem": 10
+  },
+  "promotionsConfig": {
+    "announcementText": "",
+    "announcementEnabled": false,
+    "promoCode": "",
+    "promoDiscountPercent": 0,
+    "coupons": [],
+    "flashSaleActive": true,
+    "flashSaleHeadline": "⚡ Daily Eldoret Flash Deals - Up to 25% Off",
+    "flashSaleEndsInHours": 24
+  },
+  "servicesList": [
+    {
+      "id": "srv-pos",
+      "title": "POS Software Setup & KRA e-TIMS Integration",
+      "category": "pos",
+      "shortDesc": "Complete retail POS software setup with thermal printer calibration and KRA e-TIMS electronic tax invoice compliance.",
+      "fullDesc": "We install, configure, and calibrate touch screen POS systems, thermal receipt printers, wireless barcode scanners, and direct KRA e-TIMS API transmission for supermarkets, pharmacies, wine & spirits, hardware stores, and restaurants in Kenya.",
+      "startingPriceKSh": 7500,
+      "turnaroundTime": "Same Day (2-4 Hours)",
+      "icon": "Store",
+      "enabled": true
+    },
+    {
+      "id": "srv-training",
+      "title": "ICT Short Courses & Point of Sale Staff Training",
+      "category": "training",
+      "shortDesc": "Hands-on practical training on POS cashier management, accounting software, and computer packages at Tarita Centre, Eldoret.",
+      "fullDesc": "Intensive short courses taught by certified IT engineers. Covers POS cashier checkout workflows, daily stock take reconciliation, thermal receipt printer troubleshooting, Windows & Office essentials, and basic computer repair.",
+      "startingPriceKSh": 4500,
+      "turnaroundTime": "1 - 2 Weeks Flexible",
+      "icon": "GraduationCap",
+      "enabled": true
+    },
+    {
+      "id": "srv-repair",
+      "title": "Laptop Diagnostics, Screen & Motherboard Repair",
+      "category": "repair",
+      "shortDesc": "Expert hardware diagnosis, screen replacements, keyboard repairs, SSD high-speed upgrades, and deep dust-cleaning.",
+      "fullDesc": "State-of-the-art repair lab at Tarita Centre, Eldoret. Genuine OEM screens for HP, Dell, ThinkPad, Lenovo, and MacBooks. Same-day RAM and SSD upgrades with full data backup and Windows 11 installation.",
+      "startingPriceKSh": 1500,
+      "turnaroundTime": "2 - 24 Hours",
+      "icon": "Wrench",
+      "enabled": true
+    },
+    {
+      "id": "srv-cctv",
+      "title": "Networking, Wi-Fi Setup & CCTV Camera Installation",
+      "category": "networking",
+      "shortDesc": "Structured Cat6 network cabling, office Wi-Fi range extension, and Hikvision HD/IP camera installation with mobile remote view.",
+      "fullDesc": "Professional network design for offices, schools, and business premises. CCTV surveillance with night-vision color, continuous recording, and real-time remote monitoring on your smartphone anywhere in Kenya.",
+      "startingPriceKSh": 12000,
+      "turnaroundTime": "1 - 3 Days",
+      "icon": "ShieldCheck",
+      "enabled": true
+    }
+  ],
+  "staffAccounts": {
+    "info@rohal.co.ke": {
+      "passwordHash": "RohalAdmin@2026!",
+      "user": {
+        "id": "staff-owner-01",
+        "email": "info@rohal.co.ke",
+        "name": "Rohal Technologies (Primary Super Admin)",
+        "role": "admin",
+        "roleTitle": "Primary Super Administrator & Store Owner",
+        "phone": "+254 735 576 324",
+        "department": "Executive Store Administration",
+        "permissions": [
+          "all",
+          "manage_cms",
+          "manage_themes",
+          "manage_plugins",
+          "manage_mpesa_api",
+          "manage_orders",
+          "manage_inventory",
+          "manage_taxonomy",
+          "manage_promotions",
+          "manage_loyalty",
+          "manage_staff",
+          "manage_users"
+        ],
+        "createdAt": "2025-01-01T00:00:00.000Z",
+        "isActive": true,
+        "isApproved": true,
+        "approvalStatus": "approved",
+        "isOwner": true,
+        "approvedBy": "system_root",
+        "approvedAt": "2025-01-01T00:00:00.000Z"
+      }
+    },
+    "technologiesrohal@gmail.com": {
+      "passwordHash": "RohalAdmin@2026!",
+      "user": {
+        "id": "staff-owner-02",
+        "email": "technologiesrohal@gmail.com",
+        "name": "Rohal Technologies Gmail (Super Admin & Owner)",
+        "role": "admin",
+        "roleTitle": "Store Owner & Super Administrator (Gmail)",
+        "phone": "+254 791 972 139",
+        "department": "Executive Store Administration",
+        "permissions": [
+          "all",
+          "manage_cms",
+          "manage_themes",
+          "manage_plugins",
+          "manage_mpesa_api",
+          "manage_orders",
+          "manage_inventory",
+          "manage_taxonomy",
+          "manage_promotions",
+          "manage_loyalty",
+          "manage_staff",
+          "manage_users"
+        ],
+        "createdAt": "2025-01-01T00:00:00.000Z",
+        "isActive": true,
+        "isApproved": true,
+        "approvalStatus": "approved",
+        "isOwner": true,
+        "approvedBy": "system_root",
+        "approvedAt": "2025-01-01T00:00:00.000Z"
+      }
+    }
+  },
+  "plugins": [
+    {
+      "id": "plugin-mpesa",
+      "slug": "lipa-na-mpesa-gateway",
+      "name": "Safaricom Daraja Lipa na M-Pesa Gateway",
+      "category": "payment",
+      "version": "v3.2.0",
+      "description": "Native integration with Safaricom Daraja 2.0 API supporting instant STK Push, Buy Goods Till, and Paybill with automatic transaction receipt reconciliation.",
+      "author": "Safaricom / Rohal Tech",
+      "isEnabled": true,
+      "isInstalled": true,
+      "badge": "Core Engine",
+      "iconType": "smartphone",
+      "source": "core",
+      "configSummary": "Paybill 4114283 / Shortcode 4114283 active",
+      "settings": {
+        "environment": "production",
+        "shortcode": "4114283",
+        "paybillNumber": "4114283",
+        "accountPrefix": "ROH",
+        "enableStkPush": true
+      },
+      "documentationUrl": "https://developer.safaricom.co.ke/docs",
+      "downloadCount": 14500,
+      "rating": 4.9,
+      "installedAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "plugin-kra-etims",
+      "slug": "kra-etims-fiscal",
+      "name": "KRA e-TIMS Fiscal Electronic Receipts",
+      "category": "tax",
+      "version": "v2.1.4",
+      "description": "Compliant with Kenya Revenue Authority e-TIMS regulations. Generates cryptographic fiscal control numbers, VAT 16% breakdown, and scannable QR verification codes.",
+      "author": "KRA Authorized ISV",
+      "isEnabled": true,
+      "isInstalled": true,
+      "badge": "Statutory Compliant",
+      "iconType": "file-text",
+      "source": "core",
+      "configSummary": "PIN: P051849204Z (16% VAT automated)",
+      "settings": {
+        "kraPin": "P051849204Z",
+        "taxRate": 16,
+        "branchId": "00",
+        "generateQrCodes": true
+      },
+      "documentationUrl": "https://etims.kra.go.ke",
+      "downloadCount": 8900,
+      "rating": 4.8,
+      "installedAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "plugin-bulk-csv",
+      "slug": "bulk-csv-importer",
+      "name": "Bulk Product Catalog CSV Importer & Exporter",
+      "category": "inventory",
+      "version": "v2.0.1",
+      "description": "Upload and sync hundreds of tech products, variable pricing, commission rates, and specifications in bulk via standard RFC-4180 CSV files.",
+      "author": "Rohal Tech Labs",
+      "isEnabled": true,
+      "isInstalled": true,
+      "badge": "Catalog Essential",
+      "iconType": "file-spreadsheet",
+      "source": "core",
+      "configSummary": "Supports 24 inventory columns with SKU auto-validation",
+      "settings": {
+        "autoGenerateSkus": true,
+        "skipDuplicates": false,
+        "defaultCategory": "Laptops & Computers"
+      },
+      "downloadCount": 6200,
+      "rating": 4.7,
+      "installedAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "plugin-logistics",
+      "slug": "kenya-47-counties-logistics",
+      "name": "Kenya 47 Counties Doorstep & Pickup Stations",
+      "category": "logistics",
+      "version": "v4.1.0",
+      "description": "Seamless logistics dispatcher supporting 47 counties, 290 subcounties, and hundreds of Rohal pickup lockers and courier stations nationwide.",
+      "author": "Rohal Logistics Net",
+      "isEnabled": true,
+      "isInstalled": true,
+      "badge": "Nationwide",
+      "iconType": "truck",
+      "source": "core",
+      "configSummary": "47 Counties loaded with instant rate calculation",
+      "settings": {
+        "freeDeliveryThreshold": 50000,
+        "pickupStationFee": 250,
+        "doorstepFee": 500,
+        "autoNotifyCourier": true
+      },
+      "downloadCount": 11200,
+      "rating": 4.9,
+      "installedAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "plugin-whatsapp",
+      "slug": "whatsapp-business-order",
+      "name": "WhatsApp Business Direct Order & Instant Support",
+      "category": "communication",
+      "version": "v2.5.0",
+      "description": "Enables customers to initiate direct orders, request custom quotations, and check stock with pre-filled SKU codes and total pricing sent to Rohal staff.",
+      "author": "Meta / Rohal Tech",
+      "isEnabled": true,
+      "isInstalled": true,
+      "badge": "Popular",
+      "iconType": "message-circle",
+      "source": "core",
+      "configSummary": "Phone: +254 735 576 324 connected",
+      "settings": {
+        "phoneNumber": "+254 735 576 324",
+        "enableOrderLinks": true,
+        "autoGreeting": "Welcome to Rohal Technologies Eldoret!"
+      },
+      "downloadCount": 19800,
+      "rating": 4.9,
+      "installedAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "plugin-africas-talking",
+      "slug": "africas-talking-sms",
+      "name": "Africa's Talking SMS Gateway & Order Alerts",
+      "category": "communication",
+      "version": "v1.8.2",
+      "description": "Sends instant SMS dispatch alerts, parcel tracking codes, and payment confirmations to Kenyan mobile numbers (+254) with custom Sender ID.",
+      "author": "Africa's Talking",
+      "isEnabled": true,
+      "isInstalled": true,
+      "badge": "Active",
+      "iconType": "mail",
+      "source": "core",
+      "configSummary": "Sender ID: ROHALTECH (Active)",
+      "settings": {
+        "senderId": "ROHALTECH",
+        "notifyOnDispatch": true,
+        "notifyOnPayment": true
+      },
+      "downloadCount": 7500,
+      "rating": 4.6,
+      "installedAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "plugin-barcode",
+      "slug": "barcode-zebra-engine",
+      "name": "Inventory Barcode Scanner & Zebra / Xprinter Engine",
+      "category": "inventory",
+      "version": "v2.2.0",
+      "description": "Generates printable EAN-13 / Code 128 barcode shelf labels and thermal price tags compatible with Zebra, Xprinter, and TSC label printers.",
+      "author": "Rohal Hardware Suite",
+      "isEnabled": true,
+      "isInstalled": true,
+      "badge": "Hardware Sync",
+      "iconType": "barcode",
+      "source": "core",
+      "configSummary": "Standard Code 128 & EAN-13 configured",
+      "settings": {
+        "defaultFormat": "CODE128",
+        "includeStoreName": true,
+        "labelWidthMm": 50,
+        "labelHeightMm": 30
+      },
+      "downloadCount": 5400,
+      "rating": 4.8,
+      "installedAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "plugin-ga4-meta",
+      "slug": "google-analytics-meta-pixel",
+      "name": "Google Analytics 4 & Meta Pixel Kenya Commerce",
+      "category": "marketing",
+      "version": "v1.4.0",
+      "description": "Track page views, product impressions, add-to-cart events, checkout steps, and M-Pesa purchase conversions with automated dataLayer pushes.",
+      "author": "Google / Meta",
+      "isEnabled": true,
+      "isInstalled": true,
+      "badge": "Analytics",
+      "iconType": "sparkles",
+      "source": "core",
+      "configSummary": "Not configured",
+      "settings": {
+        "measurementId": "",
+        "metaPixelId": "",
+        "trackPurchases": true
+      },
+      "downloadCount": 8800,
+      "rating": 4.7,
+      "installedAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "plugin-wordpress",
+      "slug": "wordpress-woocommerce-rest-api",
+      "name": "WordPress & WooCommerce REST API Sync Engine",
+      "category": "cms",
+      "version": "v3.0.0",
+      "description": "Two-way synchronization of products, stock levels, orders, and customer accounts between Rohal Online and external WordPress / WooCommerce stores.",
+      "author": "Automattic / Rohal Tech",
+      "isEnabled": true,
+      "isInstalled": true,
+      "badge": "Headless CMS",
+      "iconType": "layers",
+      "source": "core",
+      "configSummary": "Endpoint configured via Admin",
+      "settings": {
+        "endpointUrl": "https://rohal.co.ke/wp-json/wc/v3",
+        "consumerKey": "",
+        "syncIntervalMinutes": 15
+      },
+      "downloadCount": 16200,
+      "rating": 4.9,
+      "installedAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "wp-plugin-yoast-seo",
+      "slug": "wordpress-seo",
+      "wpSlug": "wordpress-seo",
+      "name": "Yoast SEO for WooCommerce & WordPress",
+      "category": "seo",
+      "version": "v23.4",
+      "description": "The #1 WordPress SEO plugin. Automatically manages XML sitemaps, OpenGraph metadata, schema.org structured data, and search preview ranking.",
+      "author": "Team Yoast",
+      "authorUrl": "https://yoast.com",
+      "downloadCount": 5000000,
+      "rating": 4.9,
+      "iconType": "sparkles",
+      "badge": "Official WP Directory",
+      "requiresWpVersion": "6.0+",
+      "settings": {
+        "enableXmlSitemaps": true,
+        "autoGenerateMetaDesc": true,
+        "openGraphEnabled": true,
+        "twitterCards": true
+      },
+      "documentationUrl": "https://yoast.com/wordpress/plugins/seo/",
+      "isEnabled": true,
+      "isInstalled": true,
+      "source": "directory",
+      "installedAt": "2026-09-17T14:58:48.383Z"
+    }
+  ]
+}

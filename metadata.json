@@ -1,0 +1,6 @@
+{
+  "name": "Rohal Online - Kenya Tech & Electronics",
+  "description": "A premier Kenyan e-commerce platform mirroring Rohal Technologies catalog with Jumia-inspired layout, advanced search filtering, Kenyan Shillings pricing, and Lipa na M-Pesa integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

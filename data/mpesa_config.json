@@ -1,0 +1,13 @@
+{
+  "environment": "production",
+  "consumerKey": "",
+  "consumerSecret": "",
+  "passkey": "",
+  "shortcode": "4114283",
+  "shortcodeType": "paybill",
+  "paybillNumber": "4114283",
+  "tillNumber": "",
+  "callbackUrl": "",
+  "accountReference": "ROHALTECH",
+  "transactionDesc": "Rohal Purchase"
+}
